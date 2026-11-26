@@ -44,44 +44,14 @@ sharing reproducible code.
 
 ### Selected research code
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/dansileshi/Eye-Movement-kde-analysis">Eye-Movement Signal Analysis</a></h4>
-      Time-series analysis of eye-movement recordings using kernel density estimation.
-      <br/><br/><code>Time Series</code> <code>Signal Processing</code> <code>Statistics</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/dansileshi/LLMS">LLMS</a></h4>
-      Experiments applying large language models to a range of tasks, in ready-to-run notebooks.
-      <br/><br/><code>LLMs</code> <code>Python</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/dansileshi/Text_analysis">NLP Methods</a></h4>
-      Full implementations of core natural-language-processing methods in Python.
-      <br/><br/><code>NLP</code> <code>Text Analysis</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/dansileshi/Miscellaneous-Projects">Deep Learning Projects</a></h4>
-      Deep-learning experiments in TensorFlow, from computer vision to sequence models.
-      <br/><br/><code>Deep Learning</code> <code>Computer Vision</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/dansileshi/Recommender-Systems">Recommender Systems</a></h4>
-      Implementations of recommendation algorithms, from classical baselines to learned models.
-      <br/><br/><code>RecSys</code> <code>Python</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/dansileshi/PySpark_ML">PySpark ML</a> · <a href="https://github.com/dansileshi/Polars">Polars</a></h4>
-      Analysis of large real-world datasets with PySpark and Polars.
-      <br/><br/><code>Large-scale Data</code> <code>Spark</code> <code>Polars</code>
-    </td>
-  </tr>
-</table>
+| Project | Focus |
+|---|---|
+| [Eye-Movement Analysis](https://github.com/dansileshi/Eye-Movement-kde-analysis) | Time-series and signal analysis |
+| [LLMS](https://github.com/dansileshi/LLMS) | Large language model experiments |
+| [NLP Methods](https://github.com/dansileshi/Text_analysis) | Natural language processing |
+| [Deep Learning Projects](https://github.com/dansileshi/Miscellaneous-Projects) | Computer vision and sequence models |
+| [Recommender Systems](https://github.com/dansileshi/Recommender-Systems) | Recommendation algorithms |
+| [PySpark ML](https://github.com/dansileshi/PySpark_ML) · [Polars](https://github.com/dansileshi/Polars) | Large-scale data analysis |
 
 <p align="right"><a href="https://github.com/dansileshi?tab=repositories">All repositories →</a></p>
 
