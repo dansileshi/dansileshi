@@ -1,7 +1,4 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=120&section=header&text=Daniel%20Sileshi&fontSize=42&fontColor=ffffff&fontAlignY=50" alt="Daniel Sileshi" />
-</p>
+<h1 align="center">Daniel S Asfaw</h1>
 
 <p align="center">
   <b>Researcher · Data Scientist</b><br/>
@@ -28,17 +25,6 @@ sharing reproducible code.
 - **Approach:** rigorous experimentation, statistical analysis and open, reproducible implementations
 - **Open science:** notebook-first reference code that others can learn from and build on
 - **Open to:** research collaborations, academic–industry projects, and research or data scientist roles
-
----
-
-### Research & publications
-
-<!-- Replace with your own papers. Keep 3–5 of your most important. -->
-- **Paper title** — Authors · *Venue*, Year · [Paper](#) · [Code](#)
-- **Paper title** — Authors · *Venue*, Year · [Paper](#) · [Code](#)
-- **Paper title** — Authors · *Venue*, Year · [Paper](#)
-
-<sub>Full list on <a href="https://scholar.google.com/citations?user=YOUR-SCHOLAR-ID">Google Scholar</a>.</sub>
 
 ---
 
